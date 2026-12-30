@@ -1,0 +1,13 @@
+A1: Escenario A, D_max = mu_max
+Welch: 19 ventanas Hann de 1 día, 50% de solape; resolución 1.00 día^-1; Nyquist 5000 día^-1
+Medias días 20-30: D 0.5358, mu 0.5359, q 3.5695, S 0.03472, x 27.987
+Pulsos: 267.9 por día; espaciado (múltiplos de tau): 3 tau 26.8%, 4 tau 73.2%
+Pico principal de D: 252 día^-1
+PSD relativa en ese pico [dB]: D -5.0 | S -7.4 | x -74.4 | q -77.8 | mu -78.2
+S - q en el pico: 70.4 dB
+mu respecto de D en el pico: medido -73.2 dB | Sección 3.2 -72.8 dB (w_c = 0.545, p_S = 1401 rad/día)
+Armónicos de la luz, D  (% de la media): 1: 6.720 | 2: 3.425 | 3: 8.000 | 4: 4.540 | 5: 1.252 | 6: 2.699
+Armónicos de la luz, S  (% de la media): 1: 6.824 | 2: 3.457 | 3: 8.216 | 4: 4.597 | 5: 1.236 | 6: 2.801
+Armónicos de la luz, x  (% de la media): 1: 0.004 | 2: 0.002 | 3: 0.005 | 4: 0.002 | 5: 0.001 | 6: 0.001
+Armónicos de la luz, q  (% de la media): 1: 0.012 | 2: 0.006 | 3: 0.009 | 4: 0.005 | 5: 0.003 | 6: 0.003
+Armónicos de la luz, mu (% de la media): 1: 6.672 | 2: 3.377 | 3: 8.054 | 4: 4.480 | 5: 1.204 | 6: 2.706

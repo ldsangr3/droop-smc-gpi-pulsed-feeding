@@ -1,0 +1,6 @@
+A50: Escenario A, D_max = 50 mu_max (simulado 2026-12-10 13:32)
+  llega al 98% de x* el día 7.67
+  días 20-30: x medio 26.666 (mín 25.349, máx 28.017)
+  D medio 0.5600 | mu medio 0.5563 | D_max 100 | tau 0.001 día
+  5.6 pulsos/día (uno cada 257.14 min) | D_medio/(D_max*tau) = 5.6
+  q medio 3.7104 | S medio 1.06743

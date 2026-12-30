@@ -1,0 +1,6 @@
+B: Escenario B: escalones de S_in (días 10, 15, 20) y falla del 50 % (día 10) (simulado 2026-12-10 13:32)
+  llega al 98% de x* el día 7.67
+  días 20-30: x medio 28.002 (mín 27.985, máx 28.020)
+  D medio 0.5682 | mu medio 0.5682 | D_max 2 | tau 0.001 día
+  428.9 pulsos/día (uno cada 3.36 min) | D_medio/(D_max*tau) = 284.1
+  q medio 3.8019 | S medio 0.03530

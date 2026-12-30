@@ -1,0 +1,12 @@
+B: Escenario B: escalones de S_in (días 10, 15, 20) y falla del 50 % (día 10)
+Fin de la fase de alcance (sigma = 0): día 8.03
+Días 10-30: IAE 0.1029 | ITAE 2.050 | MAE = IAE/20 0.00515 (0.018% de x*) | |sigma| máx 0.0360
+  |sigma| > 0.01: 12.0% del tiempo; sigma*dsigma < 0 en 70.7% de esos instantes
+  |sigma| > 0.02: 0.0% del tiempo; sigma*dsigma < 0 en 98.4% de esos instantes
+  |sigma| > 0.03: 0.0% del tiempo; sigma*dsigma < 0 en 100.0% de esos instantes
+Días 12-15 (S_in 110 + falla): x 28.001 [27.984, 28.018] | D 0.5207 | mu 0.5207 (máx 0.666) | D_max 1 | bomba encendida 52.1% | 455 pulsos/día de 1.14 tau | q 3.483 | S 0.0316
+Días 17-20 (S_in 90 + falla): x 28.000 [27.985, 28.017] | D 0.4930 | mu 0.4930 (máx 0.602) | D_max 1 | bomba encendida 49.3% | 461 pulsos/día de 1.07 tau | q 3.310 | S 0.0228
+Días 25-30 (S_in 110 + falla): x 28.002 [27.987, 28.020] | D 0.5838 | mu 0.5838 (máx 0.699) | D_max 1 | bomba encendida 58.4% | 416 pulsos/día de 1.40 tau | q 3.913 | S 0.0366
+Bomba encendida, B / A1:  días 12-15 52.1% / 23.4%;  días 17-20 49.3% / 26.6%;  días 25-30 58.4% / 26.8%;
+  antes del día 10: max|x_B - x_A| = 0.0e+00, max|D_B - D_A| = 0.0e+00
+Intermediación tras la falla: mu máx 0.699 < D_max 1 (margen 0.301)
