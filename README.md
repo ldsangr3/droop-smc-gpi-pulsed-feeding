@@ -4,7 +4,7 @@ Supporting material for the manuscript
 
 > **How Intracellular Nutrient Storage Buffers Discrete Feeding in Continuous
 > Microalgal Cultures: Quantification and Design with Sliding Mode Control**
-> V. Sangregorio-Soto, E. Y. Mayorga Lancheros, L. Díaz-Muegue, R. de la Hoz.
+> V. Sangregorio-Soto, E. Y. Mayorga Lancheros, L. Díaz-Muegue, R. De la Hoz.
 > Submitted to *Fermentation* (MDPI), 2026. DOI: [to be added on acceptance]
 
 This deposit contains everything needed to reproduce every figure and every number
